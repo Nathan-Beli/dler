@@ -223,4 +223,4 @@ async def close_ticket(ctx):
 # ----------------------------
 # Lancement du bot
 # ----------------------------
-bot.run(TOKEN)
+bot.run(DISCORD_TOKEN)
